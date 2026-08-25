@@ -6,9 +6,6 @@ const nextConfig = {
       { protocol: "https", hostname: "**" }, // ajusta a dominios concretos en producción
     ],
   },
-  experimental: {
-    typedRoutes: true,
-  },
 };
 
 export default nextConfig;
