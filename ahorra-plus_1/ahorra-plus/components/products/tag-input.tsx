@@ -51,7 +51,7 @@ export function TagInput({
       e.preventDefault();
       addTag(draft);
     } else if (e.key === "Backspace" && draft === "" && value.length > 0) {
-      removeTag(value[value.length - 1]);
+      removeTag(value[value.length - 1]as string);
     }
   }
 
